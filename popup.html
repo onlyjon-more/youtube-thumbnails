@@ -1,0 +1,56 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>YouTube Thumbnail Saver</title>
+  <link rel="stylesheet" href="ui.css">
+</head>
+<body class="popup">
+  <header>
+    <h1>YouTube Thumbnail Saver</h1>
+    <a href="options.html" target="_blank" class="link">Settings</a>
+  </header>
+
+  <section id="channel" class="card">
+    <p class="muted">Reading this page…</p>
+  </section>
+
+  <section id="pick" class="card" hidden>
+    <div class="tools">
+      <input id="filter" type="search" placeholder="Filter by title" aria-label="Filter videos by title">
+      <button id="all" type="button">All</button>
+      <button id="none" type="button">None</button>
+    </div>
+    <ul id="list"></ul>
+    <div class="tools">
+      <button id="more" type="button" class="wide" style="margin-top:0">Load more videos</button>
+    </div>
+    <div class="fields" style="margin-top:10px">
+      <label>Size
+        <select id="size">
+          <option value="max">Largest (1280×720)</option>
+          <option value="high">Medium (640×480)</option>
+          <option value="medium">Small (480×360)</option>
+        </select>
+      </label>
+      <label>File type
+        <select id="format">
+          <option value="jpg">JPG</option>
+          <option value="webp">WebP</option>
+        </select>
+      </label>
+    </div>
+    <button class="primary wide" id="save" disabled>Save thumbnails</button>
+  </section>
+
+  <section id="queue-section" hidden>
+    <div class="queue-head">
+      <h2>Saving</h2>
+      <button id="clear" class="link">Clear finished</button>
+    </div>
+    <ul id="queue"></ul>
+  </section>
+
+  <script type="module" src="popup.js"></script>
+</body>
+</html>
